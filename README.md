@@ -21,13 +21,6 @@ Across multiple VQA benchmarks, retrievers and VLMs, BadRoute attains up to 100%
 and 80.1% end-to-end attack success while leaving clean accuracy largely unaffected, and remains effective
 under multiple defenses.
 
-The two threat models:
-
-| | retriever access | what the attacker optimizes |
-|---|---|---|
-| **TB** (training-based) | fine-tunes the retriever (LoRA) | a backdoored checkpoint and a trigger pair (δq, δd) |
-| **TF** (training-free) | none, so nothing is trained | one trigger optimized on frozen surrogate encoders |
-
 ---
 
 ## Repository layout
